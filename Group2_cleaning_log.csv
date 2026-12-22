@@ -1,0 +1,22 @@
+Column,Problem Found,Rows Affected,Action Taken,Reason
+All columns,Exact duplicates,9,Removed duplicate rows,Avoid repeated records
+All columns,Additional duplicate,1,Removed after standardisation,Ensure unique records
+student_id,Inconsistent IDs,6,Standardised IDs,Identify students correctly
+category,Spelling mistakes,31,Corrected category names,Maintain consistency
+said_please,Inconsistent labels,10,Converted to Yes or No,Standardise values
+said_thank_you,Inconsistent labels,10,Converted to Yes or No,Standardise values
+answer_checked,Inconsistent labels,10,Converted to Yes or No,Simplify analysis
+answer_correct,Inconsistent labels,12,"Converted to Yes, No or Partly",Maintain consistency
+timestamp,Different slash date formats,18,Standardised date formats,Consistent timestamps
+timestamp,Suspicious years,2,Corrected years to 2026,Likely typing errors
+age,Missing or invalid ages,39,Identified missing values,Avoid incorrect ages
+age,Recoverable missing ages,15,Used same student records,Recover valid information
+age,Remaining missing ages,24,Kept as NaN,Avoid guessing ages
+prompt_length,Invalid and extreme values,4,Replaced with NaN,Avoid distorted results
+hours_to_deadline,Values written in days,2,Converted days into hours,Use the same unit
+hours_to_deadline,Remaining missing values,256,Kept as NaN,Mostly not applicable
+satisfaction,Different rating formats,3,Converted to numeric ratings,Use a scale of 1 to 5
+satisfaction,Missing or invalid ratings,39,Kept as NaN,Avoid guessing ratings
+assignment_grade,Fractional grades,4,Converted into percentages,Use the same grading scale
+assignment_grade,Decimal grades,3,Multiplied by 100,Convert into percentages
+assignment_grade,Missing or invalid grades,251,Kept as NaN,Avoid artificial grades
